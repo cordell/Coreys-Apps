@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="180" viewBox="0 0 320 180">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0b1524"/>
+      <stop offset="1" stop-color="#163642"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="180" rx="10" fill="url(#bg)"/>
+  <rect x="19" y="22" width="282" height="136" rx="14" fill="none" stroke="#406176" stroke-width="1"/>
+  <rect x="34" y="51" width="76" height="76" rx="17" fill="#2CE0B7"/>
+  <path d="M64 70L64 108L92 89Z" fill="#102036"/>
+  <text x="126" y="87" font-family="DejaVu Sans" font-size="28" font-weight="bold" fill="#F0FAFF">CoreyTV</text>
+  <text x="126" y="112" font-family="DejaVu Sans" font-size="11" letter-spacing="1" fill="#95B8CA">FIND · WATCH · SEND</text>
+</svg>

@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.coreytv.app'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.coreytv.app'
+        minSdk 23
+        targetSdk 35
+        versionCode 4
+        versionName '0.4.0'
+    }
+}

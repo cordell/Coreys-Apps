@@ -1,0 +1,24 @@
+# Never commit private Android signing material
+**/signing/
+*.jks
+*.keystore
+*.p12
+
+# APKs and generated builds
+**/build/
+*.apk
+*.aab
+*.idsig
+**/.gradle/
+**/captures/
+
+# Machine-local SDK settings and downloaded toolchains
+local.properties
+**/local.properties
+.toolchain/
+**/.idea/
+
+# OS/editor leftovers
+.DS_Store
+Thumbs.db
+*.iml
